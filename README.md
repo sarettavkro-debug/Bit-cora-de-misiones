@@ -10,8 +10,16 @@ Misiones de preparación para la etapa productiva, mediante actividades práctic
  11/12/2026 | Sara Caro | Resolución de problemas | Apredí mediante la práctica como sería la mejor manera de abordar un problema de manera eficiente. | Aún en situaciones estresantes debí mantener la cabeza fría para no afectar el rendimiento del proyecto, siento que fortalecí esto. | Me comprometo a seguir aprendiendo técnicas del manejo del estrés, y como resolver problemas urgentes. |
 
  # Mi compromiso emocional 
-Describe una situación, emoción o comportamiento que identificaste durante la actividad.
+Una situación, emoción o comportamiento que identificaste durante la actividad.
 <br>
 | Cuando me enfrento a una situación difícil, normalmente… | Mi reacción habitual es…  | Una acción concreta que puedo implementar para gestionar mejor mis emociones es…  |
 | :--- | :--- | :--- | 
 | En grupo suelo aceptar el reto y busco soluciones si no hay nadie más a cargo. | Sentirme un poco ansiosa pero sin dejar de buscar soluciones. | Si la situación me está sobrepasando lo mejor para mí es alejarme por un tiempo para calmarme, respirar, llorar, comer y si puedo dormir. |
+
+ # Mi aprendizaje continuo 
+una tecnología o habilidad que te comprometes a aprender de manera autónoma durante los próximos tres meses.
+
+|  ⁠En los próximos tres meses aprenderé… | ¿qué acciones realizarás para alcanzar ese aprendizaje? |
+| :--- | :--- |
+| Comunicarme mejor en situaciones profesionales. | Veré videos de expertos en comucación para aprender técnicas que practicaré en mi etapa educativa de Campuslands y UDES.  |
+| Resolver problemas de manera eficiente. | De igual manera buscaré técnicas que me sirvan para encontrar buenas soluciones, no quiero ser alguien sin algo que aportar en este tipo de casos. | 
